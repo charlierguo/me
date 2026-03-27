@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing | Charlie Guo</title>
+    <meta
+      name="description"
+      content="A curated gateway into Charlie Guo's public writing, with featured essays and clear routes to the full archive."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body data-page="writing">
+    <div class="site-shell">
+      <div data-site-header></div>
+
+      <main>
+        <section class="page-hero panel reveal">
+          <p class="kicker">Writing</p>
+          <h1>The writing lives on Substack. This page is the map.</h1>
+          <p class="lede">
+            Artificial Ignorance is where I publish the bulk of my work. Rather
+            than mirror the archive here, I would rather point you toward a few
+            pieces that show the shape of what I care about.
+          </p>
+        </section>
+
+        <section class="section-grid writing-grid">
+          <div class="panel section-panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="section-label">Best place to start</p>
+                <h2>Featured essays</h2>
+              </div>
+            </div>
+            <div class="card-grid essay-grid" data-all-essays></div>
+          </div>
+
+          <aside class="panel section-panel accent-panel reveal">
+            <div class="section-heading">
+              <div>
+                <p class="section-label">How to browse</p>
+                <h2>A few useful entry points</h2>
+              </div>
+            </div>
+            <div class="path-list" data-writing-paths></div>
+            <div class="writing-cta">
+              <a
+                class="button"
+                href="https://www.ignorance.ai/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Visit Artificial Ignorance
+              </a>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <div data-site-footer></div>
+    </div>
+
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>
